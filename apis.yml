@@ -1,9 +1,7 @@
 aid: amazon-service-catalog
 name: Amazon Service Catalog
-description: >-
-  AWS Service Catalog enables organizations to create and manage catalogs of IT services that are approved for use on
-  AWS. IT administrators can create and manage a portfolio of products (services, applications, and others) and control
-  which users have access to which products.
+description: AWS Service Catalog enables organizations to create and manage catalogs of IT services that are approved for use on AWS. IT administrators
+  can create and manage a portfolio of products (services, applications, and others) and control which users have access to which products.
 type: Index
 deliveryModel:
   model: saas
@@ -32,25 +30,149 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-service-catalog.png
 tags:
-  - Amazon Web Services
-  - Cloud Governance
-  - Compliance
-  - IT Governance
-  - Service Catalog
+- Amazon Web Services
+- Cloud Governance
+- Compliance
+- IT Governance
+- Service Catalog
 tags_raw:
-  - AWS
-  - Cloud Governance
-  - Compliance
-  - IT Governance
-  - Service Catalog
+- AWS
+- Cloud Governance
+- Compliance
+- IT Governance
+- Service Catalog
 url: https://raw.githubusercontent.com/api-evangelist/amazon-service-catalog/refs/heads/main/apis.yml
 created: '2026-03-16'
 modified: '2026-05-19'
 specificationVersion: '0.23'
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+common:
+- type: Spectral
+  url: rules/amazon-service-catalog-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-service-catalog-rules.yml
+- type: Spectral
+  url: rules/amazon-service-catalog-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-service-catalog-vocabulary.yml
+- type: AgentSkill
+  url: skills/_index.yml
+- type: DataModel
+  url: data-model/amazon-service-catalog-data-model.yml
+- type: CLI
+  url: cli/amazon-service-catalog-cli.yml
+- type: Idempotency
+  url: conventions/amazon-service-catalog-conventions.yml
+- type: Conventions
+  url: conventions/amazon-service-catalog-conventions.yml
+- type: Compliance
+  url: https://aws.amazon.com/compliance/
+- type: ErrorCatalog
+  url: errors/amazon-service-catalog-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-service-catalog-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-service-catalog-llms.txt
+- type: SecurityTxt
+  url: well-known/amazon-service-catalog-security.txt
+- type: WellKnown
+  url: well-known/amazon-service-catalog-well-known.yml
+- type: Hosts
+  url: hosts/amazon-service-catalog-hosts.yml
+- type: Vendors
+  url: vendors/amazon-service-catalog-vendors.yml
+- type: Security
+  url: https://aws.amazon.com/security/?nc2=h_dsc_aa_sec
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: APIReference
+  url: https://docs.aws.amazon.com/cli/latest/reference/servicecatalog/index.html
+- type: GettingStarted
+  url: https://docs.aws.amazon.com/AmazonRDS/latest/gettingstartedguide/what-is-rds
+- type: Plans
+  url: plans/amazon-service-catalog-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/amazon-service-catalog-rate-limits.yml
+- type: FinOps
+  url: finops/amazon-service-catalog-finops.yml
+- type: PostmanWorkspace
+  url: https://www.postman.com/kinlaneapi/amazon-service-catalog/overview
+- type: AgenticAccess
+  url: agentic-access/amazon-service-catalog-agentic-access.yml
+- type: TrustCenter
+  url: security/amazon-service-catalog-trust-center.yml
+- type: VulnerabilityDisclosure
+  url: security/amazon-service-catalog-vulnerability-disclosure.yml
+- type: DomainSecurity
+  url: security/amazon-service-catalog-domain-security.yml
+- type: Authentication
+  url: authentication/amazon-service-catalog-authentication.yml
+- type: Portal
+  url: https://aws.amazon.com/servicecatalog/
+- type: Website
+  url: https://aws.amazon.com/servicecatalog/
+- type: Documentation
+  url: https://docs.aws.amazon.com/servicecatalog/
+- type: TermsOfService
+  url: https://aws.amazon.com/service-terms/
+- type: PrivacyPolicy
+  url: https://aws.amazon.com/privacy/
+- type: Support
+  url: https://aws.amazon.com/premiumsupport/
+- type: Blog
+  url: https://aws.amazon.com/blogs/mt/tag/aws-service-catalog/
+- type: GitHubOrganization
+  url: https://github.com/aws
+- type: Console
+  url: https://console.aws.amazon.com/servicecatalog/
+- type: Signup
+  url: https://portal.aws.amazon.com/billing/signup
+- type: Login
+  url: https://signin.aws.amazon.com/
+- type: StatusPage
+  url: https://health.aws.amazon.com/health/status
+- type: Contact
+  url: https://aws.amazon.com/contact-us/
+- type: JSONLD
+  url: json-ld/amazon-service-catalog-context.jsonld
+- type: JSONSchema
+  url: json-schema/amazon-service-catalog-portfolio-schema.json
+- type: JSONSchema
+  url: json-schema/amazon-service-catalog-product-view-summary-schema.json
+- type: JSONSchema
+  url: json-schema/amazon-service-catalog-provisioned-product-schema.json
+- type: JSONStructure
+  url: json-structure/amazon-service-catalog-portfolio-structure.json
+- type: JSONStructure
+  url: json-structure/amazon-service-catalog-product-view-summary-structure.json
+- type: JSONStructure
+  url: json-structure/amazon-service-catalog-provisioned-product-structure.json
+- type: Examples
+  url: examples/amazon-service-catalog-portfolio-example.json
+- type: Examples
+  url: examples/amazon-service-catalog-product-view-summary-example.json
+- type: Examples
+  url: examples/amazon-service-catalog-provisioned-product-example.json
+- type: SpectralRules
+  url: rules/amazon-service-catalog-spectral-rules.yml
+- type: Integrations
+  url: https://aws.amazon.com/partners/
+- type: UsageTerms
+  url: terms/amazon-service-catalog-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-service-catalog-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-service-catalog-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-service-catalog-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-service-catalog-ai-preferences.yml
 apis:
 - aid: amazon-service-catalog:amazon-service-catalog-portfolios-api
   name: Amazon Service Catalog Portfolios API
@@ -72,6 +194,18 @@ apis:
     url: https://aws.amazon.com/servicecatalog/pricing/
   - type: FAQ
     url: https://aws.amazon.com/servicecatalog/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-portfolio-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-portfolio-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-portfolio-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-portfolios-for-product-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-portfolios-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-portfolios-for-product-output-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-products-api
   name: Amazon Service Catalog Products API
   description: Product management operations
@@ -92,6 +226,18 @@ apis:
     url: https://aws.amazon.com/servicecatalog/pricing/
   - type: FAQ
     url: https://aws.amazon.com/servicecatalog/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-product-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-product-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-search-products-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-product-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-search-products-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-associate-product-with-portfolio-input-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-provisioned-products-api
   name: Amazon Service Catalog Provisioned Products API
   description: Provisioned product management
@@ -110,10 +256,21 @@ apis:
     url: https://aws.amazon.com/servicecatalog/pricing/
   - type: FAQ
     url: https://aws.amazon.com/servicecatalog/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-provisioned-product-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-search-provisioned-products-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-provisioned-product-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-search-provisioned-products-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-provisioned-product-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-provisioned-product-output-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-budget-api
   name: Amazon Service Catalog Service Catalog Budget API
-  description: >-
-    The Service Catalog Budget API from Amazon Service Catalog — 3 operation(s) for service catalog budget.
+  description: The Service Catalog Budget API from Amazon Service Catalog — 3 operation(s) for service catalog budget.
   humanURL: https://aws.amazon.com/servicecatalog/
   baseURL: https://servicecatalog.amazonaws.com
   tags:
@@ -121,11 +278,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-service-catalog-budget-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-budgets-for-resource-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-budgets-for-resource-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-disassociate-budget-from-resource-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-associate-budget-with-resource-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-associate-budget-with-resource-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-disassociate-budget-from-resource-output-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-constraint-api
   name: Amazon Service Catalog Service Catalog Constraint API
-  description: >-
-    The Service Catalog Constraint API from Amazon Service Catalog — 5 operation(s) for service catalog
-    constraint.
+  description: The Service Catalog Constraint API from Amazon Service Catalog — 5 operation(s) for service catalog constraint.
   humanURL: https://aws.amazon.com/servicecatalog/
   baseURL: https://servicecatalog.amazonaws.com
   tags:
@@ -133,11 +300,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-service-catalog-constraint-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-constraint-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-constraint-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-constraints-for-portfolio-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-constraints-for-portfolio-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-constraint-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-constraint-output-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-operations-api
   name: Amazon Service Catalog Service Catalog Operations API
-  description: >-
-    The Service Catalog Operations API from Amazon Service Catalog — 29 operation(s) for service catalog
-    operations.
+  description: The Service Catalog Operations API from Amazon Service Catalog — 29 operation(s) for service catalog operations.
   humanURL: https://aws.amazon.com/servicecatalog/
   baseURL: https://servicecatalog.amazonaws.com
   tags:
@@ -145,11 +322,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-service-catalog-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-provision-product-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-provisioning-parameters-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-terminate-provisioned-product-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-copy-product-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-provisioned-product-properties-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-search-products-as-admin-input-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-portfolio-share-api
   name: Amazon Service Catalog Service Catalog Portfolio Share API
-  description: >-
-    The Service Catalog Portfolio Share API from Amazon Service Catalog — 6 operation(s) for service catalog
-    portfolio share.
+  description: The Service Catalog Portfolio Share API from Amazon Service Catalog — 6 operation(s) for service catalog portfolio share.
   humanURL: https://aws.amazon.com/servicecatalog/
   baseURL: https://servicecatalog.amazonaws.com
   tags:
@@ -157,11 +344,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-service-catalog-portfolio-share-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-portfolio-share-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-portfolio-shares-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-portfolio-share-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-accept-portfolio-share-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-reject-portfolio-share-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-portfolio-share-output-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-principal-api
   name: Amazon Service Catalog Service Catalog Principal API
-  description: >-
-    The Service Catalog Principal API from Amazon Service Catalog — 3 operation(s) for service catalog
-    principal.
+  description: The Service Catalog Principal API from Amazon Service Catalog — 3 operation(s) for service catalog principal.
   humanURL: https://aws.amazon.com/servicecatalog/
   baseURL: https://servicecatalog.amazonaws.com
   tags:
@@ -169,11 +366,22 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-service-catalog-principal-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-associate-principal-with-portfolio-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-disassociate-principal-from-portfolio-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-principals-for-portfolio-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-principals-for-portfolio-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-associate-principal-with-portfolio-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-disassociate-principal-from-portfolio-output-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-provisioned-product-plan-api
   name: Amazon Service Catalog Service Catalog Provisioned Product Plan API
-  description: >-
-    The Service Catalog Provisioned Product Plan API from Amazon Service Catalog — 5 operation(s) for
-    service catalog provisioned product plan.
+  description: The Service Catalog Provisioned Product Plan API from Amazon Service Catalog — 5 operation(s) for service catalog provisioned product
+    plan.
   humanURL: https://aws.amazon.com/servicecatalog/
   baseURL: https://servicecatalog.amazonaws.com
   tags:
@@ -181,11 +389,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-service-catalog-provisioned-product-plan-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-provisioned-product-plan-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-provisioned-product-plans-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-provisioned-product-plan-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-provisioned-product-plan-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-execute-provisioned-product-plan-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-provisioned-product-plan-input-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-provisioning-artifact-api
   name: Amazon Service Catalog Service Catalog Provisioning Artifact API
-  description: >-
-    The Service Catalog Provisioning Artifact API from Amazon Service Catalog — 6 operation(s) for service
-    catalog provisioning artifact.
+  description: The Service Catalog Provisioning Artifact API from Amazon Service Catalog — 6 operation(s) for service catalog provisioning artifact.
   humanURL: https://aws.amazon.com/servicecatalog/
   baseURL: https://servicecatalog.amazonaws.com
   tags:
@@ -193,11 +411,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-service-catalog-provisioning-artifact-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-provisioning-artifact-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-provisioning-artifact-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-provisioning-artifact-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-describe-provisioning-artifact-output-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-provisioning-artifact-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-provisioning-artifacts-for-service-action-input-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-service-action-api
   name: Amazon Service Catalog Service Catalog Service Action API
-  description: >-
-    The Service Catalog Service Action API from Amazon Service Catalog — 10 operation(s) for service catalog
-    service action.
+  description: The Service Catalog Service Action API from Amazon Service Catalog — 10 operation(s) for service catalog service action.
   humanURL: https://aws.amazon.com/servicecatalog/
   baseURL: https://servicecatalog.amazonaws.com
   tags:
@@ -205,11 +433,21 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-service-catalog-service-action-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-service-action-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-associate-service-action-with-provisioning-artifact-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-disassociate-service-action-from-provisioning-artifact-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-service-actions-for-provisioning-artifact-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-service-action-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-delete-service-action-input-schema.json
 - aid: amazon-service-catalog:amazon-service-catalog-tag-option-api
   name: Amazon Service Catalog Service Catalog Tag Option API
-  description: >-
-    The Service Catalog Tag Option API from Amazon Service Catalog — 7 operation(s) for service catalog
-    tag option.
+  description: The Service Catalog Tag Option API from Amazon Service Catalog — 7 operation(s) for service catalog tag option.
   humanURL: https://aws.amazon.com/servicecatalog/
   baseURL: https://servicecatalog.amazonaws.com
   tags:
@@ -217,86 +455,119 @@ apis:
   properties:
   - type: OpenAPI
     url: openapi/amazon-service-catalog-tag-option-api-openapi.yml
-common:
-  - type: Plans
-    url: plans/amazon-service-catalog-plans-pricing.yml
-  - type: RateLimits
-    url: rate-limits/amazon-service-catalog-rate-limits.yml
-  - type: FinOps
-    url: finops/amazon-service-catalog-finops.yml
-  - type: PostmanWorkspace
-    url: https://www.postman.com/kinlaneapi/amazon-service-catalog/overview
-  - type: AgenticAccess
-    url: agentic-access/amazon-service-catalog-agentic-access.yml
-  - type: TrustCenter
-    url: security/amazon-service-catalog-trust-center.yml
-  - type: VulnerabilityDisclosure
-    url: security/amazon-service-catalog-vulnerability-disclosure.yml
-  - type: DomainSecurity
-    url: security/amazon-service-catalog-domain-security.yml
-  - type: Authentication
-    url: authentication/amazon-service-catalog-authentication.yml
-  - type: Portal
-    url: https://aws.amazon.com/servicecatalog/
-  - type: Website
-    url: https://aws.amazon.com/servicecatalog/
-  - type: Documentation
-    url: https://docs.aws.amazon.com/servicecatalog/
-  - type: TermsOfService
-    url: https://aws.amazon.com/service-terms/
-  - type: PrivacyPolicy
-    url: https://aws.amazon.com/privacy/
-  - type: Support
-    url: https://aws.amazon.com/premiumsupport/
-  - type: Blog
-    url: https://aws.amazon.com/blogs/mt/tag/aws-service-catalog/
-  - type: GitHubOrganization
-    url: https://github.com/aws
-  - type: Console
-    url: https://console.aws.amazon.com/servicecatalog/
-  - type: Signup
-    url: https://portal.aws.amazon.com/billing/signup
-  - type: Login
-    url: https://signin.aws.amazon.com/
-  - type: StatusPage
-    url: https://health.aws.amazon.com/health/status
-  - type: Contact
-    url: https://aws.amazon.com/contact-us/
-  - type: JSONLD
-    url: json-ld/amazon-service-catalog-context.jsonld
   - type: JSONSchema
-    url: json-schema/amazon-service-catalog-portfolio-schema.json
+    url: json-schema/amazon-service-catalog-list-tag-options-input-schema.json
   - type: JSONSchema
-    url: json-schema/amazon-service-catalog-product-view-summary-schema.json
+    url: json-schema/amazon-service-catalog-list-tag-options-output-schema.json
   - type: JSONSchema
-    url: json-schema/amazon-service-catalog-provisioned-product-schema.json
-  - type: JSONStructure
-    url: json-structure/amazon-service-catalog-portfolio-structure.json
-  - type: JSONStructure
-    url: json-structure/amazon-service-catalog-product-view-summary-structure.json
-  - type: JSONStructure
-    url: json-structure/amazon-service-catalog-provisioned-product-structure.json
-  - type: Examples
-    url: examples/amazon-service-catalog-portfolio-example.json
-  - type: Examples
-    url: examples/amazon-service-catalog-product-view-summary-example.json
-  - type: Examples
-    url: examples/amazon-service-catalog-provisioned-product-example.json
-  - type: SpectralRules
-    url: rules/amazon-service-catalog-spectral-rules.yml
-  - type: Integrations
-    url: https://aws.amazon.com/partners/
+    url: json-schema/amazon-service-catalog-update-tag-option-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-associate-tag-option-with-resource-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-disassociate-tag-option-from-resource-input-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-tag-option-input-schema.json
+- aid: amazon-service-catalog:amazon-service-catalog-applications-api
+  name: Amazon Service Catalog Service Catalog Applications API
+  description: The Service Catalog Applications API from Amazon Service Catalog — 2 operation(s) for service catalog applications.
+  humanURL: https://aws.amazon.com/servicecatalog/
+  baseURL: https://servicecatalog.amazonaws.com
+  tags:
+  - Service Catalog Applications
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-service-catalog-applications-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-get-application-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-application-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-application-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-applications-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-applications-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-delete-application-request-schema.json
+- aid: amazon-service-catalog:amazon-service-catalog-attribute-groups-api
+  name: Amazon Service Catalog Service Catalog Attribute Groups API
+  description: The Service Catalog Attribute Groups API from Amazon Service Catalog — 4 operation(s) for service catalog attribute groups.
+  humanURL: https://aws.amazon.com/servicecatalog/
+  baseURL: https://servicecatalog.amazonaws.com
+  tags:
+  - Service Catalog Attribute Groups
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-service-catalog-attribute-groups-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-get-attribute-group-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-create-attribute-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-update-attribute-group-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-associated-attribute-groups-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-attribute-groups-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-associate-attribute-group-response-schema.json
+- aid: amazon-service-catalog:amazon-service-catalog-resources-api
+  name: Amazon Service Catalog Service Catalog Resources API
+  description: The Service Catalog Resources API from Amazon Service Catalog — 2 operation(s) for service catalog resources.
+  humanURL: https://aws.amazon.com/servicecatalog/
+  baseURL: https://servicecatalog.amazonaws.com
+  tags:
+  - Service Catalog Resources
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-service-catalog-resources-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-get-associated-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-associate-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-associate-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-associated-resources-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-disassociate-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-get-associated-resource-response-schema.json
+- aid: amazon-service-catalog:amazon-service-catalog-tags-api
+  name: Amazon Service Catalog Service Catalog Tags API
+  description: The Service Catalog Tags API from Amazon Service Catalog — 1 operation(s) for service catalog tags.
+  humanURL: https://aws.amazon.com/servicecatalog/
+  baseURL: https://servicecatalog.amazonaws.com
+  tags:
+  - Service Catalog Tags
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-service-catalog-tags-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-tags-for-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-list-tags-for-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-tag-resource-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-service-catalog-untag-resource-response-schema.json
 integrations:
-  - name: Partner Programs
-  - name: Resources
-  - name: Success Stories
-  - name: Work with an AWS Partner
-  - name: AWS Marketplace
-  - name: AWS Partner Central
-  - name: Partner Paths
-  - name: co-sell with AWS
-maintainers:
-  - FN: Kin Lane
-    email: kin@apievangelist.com
+- name: Partner Programs
+- name: Resources
+- name: Success Stories
+- name: Work with an AWS Partner
+- name: AWS Marketplace
+- name: AWS Partner Central
+- name: Partner Paths
+- name: co-sell with AWS
 x-parent: amazon-web-services
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 6
+  pass: local-v6

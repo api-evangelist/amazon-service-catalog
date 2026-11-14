@@ -5,8 +5,20 @@ artifacts:
   agentic-access/amazon-service-catalog-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-service-catalog-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-service-catalog-authentication.yml:
     method: derived
+    evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-service-catalog-cli.yml:
+    method: searched
     evidence: declared in the artifact
   collections/amazon-service-catalog-portfolios-api.opencollection.json:
     method: derived
@@ -32,6 +44,24 @@ artifacts:
   collections/amazon-service-catalog.postman_collection.json:
     method: derived
     evidence: openapi/amazon-service-catalog
+  compliance/amazon-service-catalog-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-service-catalog-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-service-catalog-conventions.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-service-catalog-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-service-catalog-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-service-catalog-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-service-catalog-portfolio-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -47,6 +77,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-service-catalog-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -56,13 +89,301 @@ artifacts:
   json-ld/amazon-service-catalog-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-service-catalog-accept-portfolio-share-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-associate-attribute-group-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-associate-budget-with-resource-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-associate-budget-with-resource-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-associate-principal-with-portfolio-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-associate-principal-with-portfolio-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-associate-product-with-portfolio-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-associate-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-associate-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-associate-service-action-with-provisioning-artifact-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-associate-tag-option-with-resource-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-copy-product-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-application-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-attribute-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-constraint-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-constraint-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-portfolio-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-portfolio-share-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-product-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-provisioned-product-plan-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-provisioned-product-plan-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-provisioning-artifact-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-provisioning-artifact-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-service-action-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-create-tag-option-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-delete-application-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-delete-service-action-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-constraint-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-portfolio-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-portfolio-shares-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-product-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-provisioned-product-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-provisioned-product-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-provisioned-product-plan-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-provisioned-product-plan-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-provisioning-artifact-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-provisioning-artifact-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-describe-provisioning-parameters-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-disassociate-budget-from-resource-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-disassociate-budget-from-resource-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-disassociate-principal-from-portfolio-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-disassociate-principal-from-portfolio-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-disassociate-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-disassociate-service-action-from-provisioning-artifact-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-disassociate-tag-option-from-resource-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-execute-provisioned-product-plan-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-get-application-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-get-associated-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-get-associated-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-get-attribute-group-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-applications-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-applications-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-associated-attribute-groups-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-associated-resources-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-attribute-groups-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-budgets-for-resource-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-budgets-for-resource-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-constraints-for-portfolio-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-constraints-for-portfolio-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-portfolios-for-product-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-portfolios-for-product-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-portfolios-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-principals-for-portfolio-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-principals-for-portfolio-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-provisioned-product-plans-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-provisioning-artifacts-for-service-action-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-service-actions-for-provisioning-artifact-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-tag-options-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-tag-options-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-tags-for-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-list-tags-for-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-service-catalog-portfolio-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-service-catalog-product-view-summary-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-service-catalog-provision-product-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-service-catalog-provisioned-product-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-reject-portfolio-share-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-search-products-as-admin-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-search-products-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-search-products-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-search-provisioned-products-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-search-provisioned-products-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-tag-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-terminate-provisioned-product-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-untag-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-application-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-attribute-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-constraint-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-portfolio-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-portfolio-share-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-portfolio-share-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-product-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-provisioned-product-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-provisioned-product-output-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-provisioned-product-properties-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-provisioning-artifact-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-service-action-input-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-service-catalog-update-tag-option-input-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-structure/amazon-service-catalog-portfolio-structure.json:
@@ -77,7 +398,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -146,6 +467,24 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  llms/amazon-service-catalog-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-service-catalog-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-service-catalog-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
+  openapi/amazon-service-catalog-applications-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  openapi/amazon-service-catalog-attribute-groups-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-service-catalog-budget-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -176,12 +515,24 @@ artifacts:
   openapi/amazon-service-catalog-provisioning-artifact-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/amazon-service-catalog-resources-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-service-catalog-service-action-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-service-catalog-tag-option-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  openapi/amazon-service-catalog-tags-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  packages/amazon-service-catalog-packages.yml:
+    method: unknown
+    evidence: no authorship recorded
+  patterns/amazon-service-catalog-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-service-catalog-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -197,10 +548,16 @@ artifacts:
   postman/amazon-service-catalog-provisioned-products-api.postman_collection.json:
     method: derived
     evidence: openapi/amazon-service-catalog-provisioned-products-api
+  privacy/amazon-service-catalog-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-service-catalog-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-service-catalog-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-service-catalog-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-service-catalog-spectral-rules.yml:
@@ -215,9 +572,41 @@ artifacts:
   security/amazon-service-catalog-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  skills/_index.yml:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-service-catalog-provision-product.md:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-service-catalog-publish-portfolio.md:
+    method: generated
+    evidence: declared in the artifact
   sla/amazon-service-catalog-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/service-catalog-2015-12-10.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/service-catalog/service/2015-12-10/service-catalog-2015-12-10.json
+      (sha256 8adc56cb9aef, fetched 2026-11-11T21:15:21+00:00)
+  smithy/service-catalog-appregistry-2020-06-24.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/service-catalog-appregistry/service/2020-06-24/service-catalog-appregistry-2020-06-24.json
+      (sha256 42e9c05b7de7, fetched 2026-11-11T21:15:22+00:00)
+  terms/amazon-service-catalog-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-service-catalog-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-service-catalog-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-service-catalog-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-service-catalog-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-service-catalog-well-known.yml:
     method: unknown
     evidence: no authorship recorded
